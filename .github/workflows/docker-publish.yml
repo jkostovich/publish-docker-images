@@ -22,5 +22,5 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Build and push Docker image
         run: |
-            docker build . --tag ghcr.io/<GITHUB_USERNAME>/publish-docker-images/stackoverflown:main
-            docker push ghcr.io/<GITHUB_USERNAME>/publish-docker-images/stackoverflown:main
+            docker build . --tag ghcr.io/jkostovich/publish-docker-images/stackoverflown:main
+            docker push ghcr.io/jkostovich/publish-docker-images/stackoverflown:main
